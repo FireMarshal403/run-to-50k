@@ -1,6 +1,6 @@
 {
-  "name": "Josh's Road to 50K",
-  "short_name": "Road to 50K",
+  "name": "Josh's 50K Training App",
+  "short_name": "Josh's 50K App",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
